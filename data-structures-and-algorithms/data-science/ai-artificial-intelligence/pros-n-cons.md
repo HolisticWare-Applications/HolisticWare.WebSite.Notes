@@ -10,6 +10,21 @@ pros-n-cons.md
 
 ## Cons
 
+*   Richard Denniss AI to an Australian parliamentary committee
+
+*   The business model of AI is to generate mass unemployment, it is not an unintended side effect
+
+    *   https://www.youtube.com/shorts/1ZEnf1-0nvU
+
+*   AI is based on the business model of creating mass unemployment.
+
+    *   https://www.youtube.com/shorts/DCPS95DN8e8
+
+
+*   https://www.youtube.com/watch?v=lB7H3JNCkwA
+
+*   https://www.youtube.com/watch?v=9NhReXLw4eQ
+
 *   https://github.com/openai/codex/issues/59060
 
 *   https://discord.com/channels/735232616642510888/1221848216677519370/1567950004793114654
